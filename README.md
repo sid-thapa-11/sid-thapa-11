@@ -59,7 +59,6 @@ An AI-powered mock interview platform designed to help candidates prepare for jo
 
 ---
 
-## 🐍 Contribution Activity
 
 
 ## 🚀 My Coding Universe
