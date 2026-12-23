@@ -61,9 +61,13 @@ An AI-powered mock interview platform designed to help candidates prepare for jo
 
 ## 🐍 Contribution Activity
 
+
+## 🚀 My Coding Universe
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sid-thapa-11/sid-thapa-11/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+  <img src="game.gif" width="100%" alt="GitHub Space Shooter" />
 </p>
+
 
 ---
 
