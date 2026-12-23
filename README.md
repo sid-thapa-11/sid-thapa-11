@@ -1,134 +1,99 @@
-<!-- ================================================== -->
-<!-- SIDDHARTH THAPA | GITHUB PROFILE -->
-<!-- ================================================== -->
+\<!-- TOP ANIMATED HEADER -->
 
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=8" width="100%"/>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090B,50:312E81,100:7C3AED&text=SIDDHARTH%20THAPA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=ENGINEERING%20THE%20FUTURE&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:09090B,50:312E81,100:7C3AED\&text=SIDDHARTH%20THAPA\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=ENGINEERING%20THE%20FUTURE\&descAlignY=58\&animation=fadeIn)"/>
 
-# SIDDHARTH THAPA
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=700&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student;Software+Development+Enthusiast;Exploring+Artificial+Intelligence;Building+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&duration=2500\&pause=700\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Computer+Engineering+Student;Software+Development+Enthusiast;Exploring+Artificial+Intelligence;Building+Ideas+Into+Reality)" />
 
-### Computer Engineering · Software Development · Artificial Intelligence
+\<br/>
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+software+with+purpose.;Exploring+intelligent+systems.;Learning+by+building.;Turning+ideas+into+working+solutions." alt="Introduction"/>
-</p>
+\<img src="[https://komarev.com/ghpvc/?username=sid-thapa-11&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=sid-thapa-11\&style=for-the-badge\&color=7C3AED\&label=PROFILE+VIEWS)"/>
 
-<a href="https://github.com/sid-thapa-11">
-  <img src="https://img.shields.io/badge/GitHub-sid--thapa--11-161B22?style=flat-square&logo=github&logoColor=white"/>
-</a>
-<img src="https://img.shields.io/badge/Focus-Software%20Engineering-A78BFA?style=flat-square"/>
-<img src="https://img.shields.io/badge/Status-Always%20Learning-161B22?style=flat-square"/>
-
-</div>
+\</div>
 
 ---
 
-## / About
+\<!-- ABOUT SECTION -->
 
-I'm **Siddharth Thapa**, a Computer Engineering student at Kathmandu University interested in software engineering, full-stack development, and artificial intelligence.
+## ✦ About Me
 
-I enjoy understanding how systems work, exploring new technologies, and turning ideas into practical applications.
+Computer Engineering student at Kathmandu University, exploring the intersection of software engineering, intelligent systems, and creative problem-solving.
 
-My approach is simple: **understand the problem, design the solution, build it, and keep improving.**
+I enjoy building practical applications, understanding complex systems, and continuously improving my engineering skills.
 
-- 🎓 Computer Engineering — Kathmandu University
-- 🌐 Exploring full-stack application development
-- 🤖 Interested in AI-powered applications and intelligent systems
-- 🧩 Enjoy solving problems and learning through implementation
-- 🚀 Currently developing InterviewAI
+\<br/>
 
----
+\<!-- DECORATIVE TECH STRIP -->
 
-## / Technical Stack
-
-Technologies I've explored and worked with:
-
-<div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=js,python,java,html,css" />
-
-### Frameworks & Backend
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express" />
-
-### Database & Development Tools
-
-<img src="https://skillicons.dev/icons?i=firebase,git,github,vscode" />
-
-</div>
+\<div align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,python,java,react,nodejs,firebase,git,github,vscode&theme=dark&perline=9](https://skillicons.dev/icons?i=js,python,java,react,nodejs,firebase,git,github,vscode\&theme=dark\&perline=9)"/>
+\</div>
 
 ---
 
-## / Selected Projects
+\<!-- FEATURED PROJECT DECORATION -->
 
-### 01 — InterviewAI
+## ✦ Featured Work
 
-**AI-Powered Multimodal Interview Coach**
+\<div align="center">
 
-An intelligent mock interview platform designed to help candidates prepare for real-world job interviews.
+\<a href="[https://github.com/sid-thapa-11](https://github.com/sid-thapa-11)">   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=sid-thapa-11&repo=sid-thapa-11&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=sid-thapa-11\&repo=sid-thapa-11\&theme=tokyonight\&hide_border=true)"/> \</a>
 
-**Core features**
-- CV analysis to understand candidate experience and qualifications.
-- Personalized interview question generation.
-- Interactive mock interview sessions.
-- AI-based response evaluation and feedback.
-- Recommendations to improve interview performance.
+\</div>
 
-**Technology direction:** React · Node.js · Firebase · Open-source AI models
+### 🤖 InterviewAI
+
+An AI-powered interview preparation platform that analyzes candidate CVs, generates personalized interview questions, conducts mock interviews, and provides performance feedback.
 
 ---
 
-### 02 — More projects coming
+\<!-- GITHUB ANALYTICS -->
 
-I use my repositories to experiment with ideas, learn new technologies, and build practical solutions.
+## ✦ GitHub Activity
 
-Explore my repositories:
+\<div align="center">
 
-<a href="https://github.com/sid-thapa-11?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore%20Repositories-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=sid-thapa-11&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sid-thapa-11\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
 
----
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sid-thapa-11&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sid-thapa-11\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
 
-## / GitHub Analytics
+\<br/>\<br/>
 
-<div align="center">
+\<img width="70%" src="[https://streak-stats.demolab.com?user=sid-thapa-11&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sid-thapa-11\&theme=tokyonight\&hide_border=true)"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sid-thapa-11&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sid-thapa-11&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=sid-thapa-11&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" />
-
-</div>
+\</div>
 
 ---
 
-## / Beyond The Code
+\<!-- CONTRIBUTION SNAKE -->
 
-I believe good engineering comes from curiosity, consistency, and a willingness to understand things deeply.
+## ✦ Contribution Graph
 
-Outside building software, I enjoy exploring science, mathematics, technology, and new ideas.
+\<div align="center">
+
+\<img width="100%" src="[https://raw.githubusercontent.com/sid-thapa-11/sid-thapa-11/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/sid-thapa-11/sid-thapa-11/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake"/>
+
+\</div>
 
 ---
 
-## / Connect
+\<!-- CONNECT -->
 
-<div align="center">
+## ✦ Let's Connect
 
-<a href="https://github.com/sid-thapa-11">
-  <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<div align="center">
 
-<!-- Add your LinkedIn and portfolio links here when available -->
+\<a href="[https://github.com/sid-thapa-11](https://github.com/sid-thapa-11)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
-<br/><br/>
+\<!-- Add LinkedIn and portfolio links here -->
 
-<sub>Designed with intention. Built with curiosity. Improved with every commit.</sub>
+\<br/>\<br/>
 
-</div>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:09090B&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7C3AED,100:09090B\&height=100\&section=footer)"/>
+
+\<sub>Building. Learning. Experimenting. Evolving.\</sub>
+
+\</div>
