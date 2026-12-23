@@ -1,6 +1,6 @@
 👋 Hey, I'm Siddharth Thapa!
 
-<h3 align="center">💻 Computer Engineering Student | Software Developer | Problem Solver 🚀</h3>
+<h3 align="center">💻 Computer Engineering Student | Software Developer </h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=750&lines=Computer+Engineering+Student;Building+Web+and+Mobile+Applications;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Software;Learning+Through+Building" alt="Typing SVG" />
@@ -10,75 +10,13 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:111827&height=150&section=header" width="100%" />
 </p>
 
-🧑‍💻 About Me
+## 🧑‍💻 About Me
 
-Hey! I'm Siddharth Thapa, a Computer Engineering student at Kathmandu University with a passion for software development and solving real-world problems through technology.
+I'm **Siddharth Thapa**, a Computer Engineering student at Kathmandu University who enjoys building practical software solutions.
 
-I enjoy designing and developing applications across different platforms, from mobile apps and desktop software to web-based solutions. Through collaborative and academic projects, I've gained practical experience in application development, database integration, user interface design, and building interactive systems.
+💻 Interested in web, mobile, and desktop development, with hands-on experience in React Native, Firebase, C++, and Qt. Always exploring new technologies and turning ideas into working projects.
 
-🎓 Pursuing Computer Engineering at Kathmandu University.
-
-🌐 Interested in web application development and full-stack technologies.
-
-📱 Experienced in building mobile application prototypes using React Native and Expo.
-
-🖥️ Worked with C++ and Qt to develop interactive desktop applications.
-
-🔥 Hands-on experience with Firebase and JSON-based data management.
-
-🤖 Interested in AI-powered applications and intelligent systems.
-
-🧩 Enjoy solving problems, exploring new technologies, and learning by building.
-
-I believe the best way to grow as a developer is to experiment, collaborate, and turn ideas into working applications.
-
-"Great ideas become meaningful when you build them."
-
-🚀 Featured Projects
-
-🏠 Sthaankhoj — Room Finder Near Kathmandu University
-
-A digital room-finding platform designed to make accommodation hunting easier for students and tenants around Kathmandu University.
-
-Connects landlords with students and potential tenants.
-
-Provides property listings and room availability information.
-
-Includes price analytics and interactive room mapping.
-
-Features AI-powered chatbot assistance.
-
-Supports English and Nepali languages.
-
-Focuses on improving accessibility, transparency, and fraud prevention.
-
-📱 FitTrack — Mobile Application Prototype
-
-A collaborative mobile application project built using React Native, Expo, and Firebase.
-
-Developed a mobile application prototype.
-
-Organized the project into separate backend and mobile components.
-
-Used Firebase for application data management.
-
-Focused on mobile UI development and user interaction.
-
-🏛️ LGSF — Local Government Service Finder
-
-A Qt-based desktop virtual assistant developed using C++ and Qt to help users access information about local government services.
-
-Provides conversational access to local government information.
-
-Uses keyword-based intent matching to understand user queries.
-
-Stores intents and responses in JSON files.
-
-Includes an interactive chat interface.
-
-Features letter-by-letter typing animation using QTimer.
-
-Designed to make public service information easier to access.
+> "Learn. Build. Improve. Repeat. 🚀"
 
 🛠️ Technologies & Tools
 
