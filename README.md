@@ -7,7 +7,11 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:111827&height=150&section=header" width="100%" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=venom&color=0:0F172A,50:312E81,100:7C3AED&height=180&section=header&text=SIDDHARTH%20THAPA&fontSize=38&fontColor=FFFFFF&fontAlignY=45&desc=Computer%20Engineering%20Student%20%7C%20Developer&descSize=16&descAlignY=68"
+    width="100%"
+    alt="Siddharth Thapa"
+  />
 </p>
 
 ## 🧑‍💻 About Me
