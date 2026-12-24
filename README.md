@@ -1,6 +1,4 @@
-👋 Hey, I'm Siddharth Thapa!
 
-<h3 align="center">💻 Computer Engineering Student | Software Developer </h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=750&lines=Computer+Engineering+Student;Building+Web+and+Mobile+Applications;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Software;Learning+Through+Building" alt="Typing SVG" />
