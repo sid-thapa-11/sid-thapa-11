@@ -22,10 +22,17 @@ I'm **Siddharth Thapa**, a Computer Engineering student at Kathmandu University 
 
 🛠️ Technologies & Tools
 
-<p align="center">   <img src="https://skillicons.dev/icons?i=html,css,js,react,firebase,cpp,qt,git,github,vscode&perline=5" /> </p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,c,js,react,nextjs,nodejs,express,fastapi,postgres,firebase,vercel,qt,git,github,latex&perline=5" />
+</p>
 
-<p align="center">   <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />   <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />   <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" />   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" /> </p>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nodemon-323330?style=for-the-badge&logo=nodemon&logoColor=BBDEAD" />
+  <img src="https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
+</p>
 📊 GitHub Statistics
 
 <p align="center">
