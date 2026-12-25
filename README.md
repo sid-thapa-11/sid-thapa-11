@@ -75,7 +75,7 @@ I'm **Siddharth Thapa**, a Computer Engineering student at Kathmandu University 
 </table>
 🌐 Connect With Me
 
-<p align="center">   <a href="mailto:thapasiddharthh19@gmail.com">     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />   </a>   <a href="https://wa.me/9779765039885">     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />   </a>   <a href="https://www.instagram.com/t.sidd_/">     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />   </a>   <a href="https://github.com/sid-thapa-11">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />   </a> </p>
+<p align="center">   <a href="mailto:thapasiddharthh19@gmail.com">     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />   </a>   <a href="https://wa.me/9779765039885">     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />   </a>   <a href="https://www.instagram.com/t.sidd_/">     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />   </a>  </p>
 
 <p align="center">   💌 Feel free to reach out. I'm always open to learning, collaborating, and building something meaningful. </p>
 
