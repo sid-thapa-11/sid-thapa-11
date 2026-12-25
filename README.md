@@ -6,7 +6,7 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=venom&color=0:0F172A,50:312E81,100:7C3AED&height=180&section=header&text=SIDDHARTH%20THAPA&fontSize=38&fontColor=FFFFFF&fontAlignY=45&desc=Computer%20Engineering%20Student%20%7C%20Developer&descSize=16&descAlignY=68"
+    src="https://capsule-render.vercel.app/api?type=venom&color=0:0F172A,50:312E81,100:7C3AED&height=180&section=header&text=SIDDHARTH%20THAPA&fontSize=38&fontColor=FFFFFF&fontAlignY=45"
     width="100%"
     alt="Siddharth Thapa"
   />
