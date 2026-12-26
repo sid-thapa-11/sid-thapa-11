@@ -10,18 +10,8 @@
   <img src="./about-me.svg" width="100%" alt="About me: Siddharth Thapa, Computer Engineering student at Kathmandu University, singer and athlete. I build web, mobile and desktop software with React Native, Firebase, C++ and Qt, and I'm exploring AI." />
 </p>
 
-🛠️ Technologies & Tools
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,js,react,nextjs,nodejs,express,fastapi,postgres,firebase,vercel,qt,git,github,latex&perline=5" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nodemon-323330?style=for-the-badge&logo=nodemon&logoColor=BBDEAD" />
-  <img src="https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
+  <img src="./tech-stack.svg" width="100%" alt="Technologies and tools: C++, C, JavaScript, React, Next.js, React Native, Tailwind CSS, React Hook Form, Node.js, Express, FastAPI, PostgreSQL, Firebase, Qt, LaTeX, Git, GitHub, Vercel, npm, Nodemon" />
 </p>
 
 📊 GitHub Statistics
