@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./neural-river.svg" width="100%" alt="Siddharth Thapa, a river of neural networks" />
+  <img src="./neural-river - animated.svg" width="100%" alt="Siddharth Thapa, a river of neural networks" />
 </p>
 
 <p align="center">
