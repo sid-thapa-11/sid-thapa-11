@@ -80,7 +80,8 @@
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
-
-<p align="center">💌 Feel free to reach out. I'm always open to learning, collaborating, and building something meaningful.</p>
-
-<p align="center">⭐ <i>Thanks for visiting my profile. Keep exploring, keep building, and keep growing!</i></p>
+<p align="center">
+  <a href="https://github.com/sid-thapa-11/sid-thapa-11">
+    <img src="./outro.svg" width="100%" alt="Thanks for visiting. Feel free to reach out. I'm always open to learning, collaborating, and building something meaningful. Keep exploring, keep building, and keep growing!" />
+  </a>
+</p>
