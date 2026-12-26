@@ -6,13 +6,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Computer+Engineering+Student;Building+Web+and+Mobile+Applications;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Software;Learning+Through+Building" alt="Typing SVG" />
 </p>
 
-## 🧑‍💻 About Me
-
-I'm **Siddharth Thapa**, a Computer Engineering student at Kathmandu University who enjoys building practical software solutions.
-
-💻 Interested in web, mobile, and desktop development, with hands-on experience in React Native, Firebase, C++, and Qt. Always exploring new technologies and turning ideas into working projects.
-
-> "Learn. Build. Improve. Repeat. 🚀"
+<p align="center">
+  <img src="./about-me.svg" width="100%" alt="About me: Siddharth Thapa, Computer Engineering student at Kathmandu University, singer and athlete. I build web, mobile and desktop software with React Native, Firebase, C++ and Qt, and I'm exploring AI." />
+</p>
 
 🛠️ Technologies & Tools
 
