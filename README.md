@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=750&lines=Computer+Engineering+Student;Building+Web+and+Mobile+Applications;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Software;Learning+Through+Building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Computer+Engineering+Student;Building+Web+and+Mobile+Applications;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Software;Learning+Through+Building" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=venom&color=0:0F172A,50:312E81,100:7C3AED&height=180&section=header&text=SIDDHARTH%20THAPA&fontSize=38&fontColor=FFFFFF&fontAlignY=45"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E293B,100:0EA5E9&height=200&section=header&text=SIDDHARTH%20THAPA&fontSize=40&fontColor=E2E8F0&fontAlignY=38&animation=twinkling"
     width="100%"
     alt="Siddharth Thapa"
   />
