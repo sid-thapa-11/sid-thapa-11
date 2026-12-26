@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="./neural-river - animated.svg" width="100%" alt="Siddharth Thapa, a river of neural networks" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Computer+Engineering+Student;Building+Web+and+Mobile+Applications;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Software;Learning+Through+Building" alt="Typing SVG" />
+  <img src="./neural-river%20-%20animated.svg" width="100%" alt="Siddharth Thapa, a river of neural networks" />
 </p>
 
 <p align="center">
@@ -80,6 +76,7 @@
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
+
 <p align="center">
   <a href="https://github.com/sid-thapa-11/sid-thapa-11">
     <img src="./outro.svg" width="100%" alt="Thanks for visiting. Feel free to reach out. I'm always open to learning, collaborating, and building something meaningful. Keep exploring, keep building, and keep growing!" />
