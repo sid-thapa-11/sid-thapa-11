@@ -32,7 +32,7 @@
 <table align="center">
   <tr>
     <td width="33%" valign="top" align="center">
-      <h3>🏠 Sthaankhoj</h3>
+      <h3>🏠Sthaankhoj</h3>
       <img src="https://img.shields.io/badge/Platform-Room%20Finder-7C3AED?style=flat-square" />
       <p>Connects students with available rooms near Kathmandu University with smart filtering and search.</p>
       <p>
@@ -41,7 +41,7 @@
       </p>
     </td>
     <td width="33%" valign="top" align="center">
-      <h3>📱 FitTrack</h3>
+      <h3>📱FitTrack</h3>
       <img src="https://img.shields.io/badge/App-Mobile%20Prototype-0EA5E9?style=flat-square" />
       <p>Collaborative fitness & habit tracking mobile app built for smooth cross-platform performance.</p>
       <p>
@@ -51,7 +51,7 @@
       </p>
     </td>
     <td width="33%" valign="top" align="center">
-      <h3>💬 LGSF</h3>
+      <h3>💬LGSF</h3>
       <img src="https://img.shields.io/badge/Desktop-Virtual%20Assistant-10B981?style=flat-square" />
       <p>Local Government Service Finder desktop assistant helping users quickly look up civic services.</p>
       <p>
